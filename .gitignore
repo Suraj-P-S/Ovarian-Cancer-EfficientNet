@@ -1,0 +1,15 @@
+# Python cache and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and model files
+data/
+*.csv
+*.h5
+*.pt
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
